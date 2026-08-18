@@ -206,7 +206,7 @@ packages = {package["rid"]: package for package in manifest["packages"]}
 assert set(packages) == set(expected), packages
 for rid, asset in expected.items():
     package = packages[rid]
-    url = f"https://github.com/2dust/v2rayN/releases/download/7.25.3/{asset}"
+    url = f"https://github.com/sinspired/v2rayN/releases/download/7.25.3/{asset}"
     assert asset.endswith("-WebAPI-update.zip"), asset
     assert package["asset"] == asset, package
     assert package["url"] == url, package
