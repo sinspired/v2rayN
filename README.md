@@ -2,8 +2,8 @@
 
 ### A GUI client for Windows, Linux and macOS. Support [Xray](https://github.com/sinspired/Xray-core) and [sing-box](https://github.com/SagerNet/sing-box) and [others](https://github.com/sinspired/v2rayN/wiki/List-of-supported-cores)
 
-[![CodeFactor](https://www.codefactor.io/repository/github/sinspired/v2rayN/badge)](https://www.codefactor.io/repository/github/2dust/v2rayn)
-[![Release](https://img.shields.io/github/v/release/2dust/v2rayN?logo=github&label=Release)](https://github.com/sinspired/v2rayN/releases)
+[![CodeFactor](https://www.codefactor.io/repository/github/sinspired/v2rayN/badge)](https://www.codefactor.io/repository/github/sinspired/v2rayN)
+[![Release](https://img.shields.io/github/v/release/sinspired/v2rayN?logo=github&label=Release)](https://github.com/sinspired/v2rayN/releases)
 [![Downloads](https://img.shields.io/github/downloads/sinspired/v2rayN/latest/total?logo=github&label=Downloads)](https://github.com/sinspired/v2rayN/releases)
 [![Telegram](https://img.shields.io/badge/Telegram-Chat-26A5E4?logo=telegram)](https://t.me/v2rayn)
 
@@ -11,6 +11,7 @@
 [![Linux](https://img.shields.io/badge/Linux-supported-FCC624?logo=linux&logoColor=000)](https://github.com/2dust/v2rayN)
 [![macOS](https://img.shields.io/badge/macOS-supported-000000?logo=apple)](https://github.com/2dust/v2rayN)
 [![GPG Signed](https://img.shields.io/badge/GPG-signed-4B32C3?logo=gnuprivacyguard)](https://github.com/2dust/v2rayN)
+
 
 ---
 
@@ -22,11 +23,12 @@ Download the latest release here:
 
 [https://github.com/sinspired/v2rayN/releases](https://github.com/sinspired/v2rayN/releases)
 
+
 > [!TIP]
 > v2rayN is the desktop version. For the mobile version, please visit the v2rayNG \
 > v2rayN 是电脑版，手机版请访问 v2rayNG
 >
-> https://github.com/2dust/v2rayNG
+> https://github.com/sinspired/v2rayNG
 
 ---
 
