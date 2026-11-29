@@ -22,9 +22,9 @@ public class WebReleaseChannelTests
     [Test]
     public async Task ReleaseIndexUrlIsBuiltFromTheBuildRepository()
     {
-        await WebReleaseChannel.BuildReleaseIndexUrl("2dust/v2rayN")
+        await WebReleaseChannel.BuildReleaseIndexUrl("sinspired/v2rayN")
             .Should().BeEqualTo("https://api.github.com/repos/sinspired/v2rayN/releases?per_page=100");
-        await WebReleaseChannel.DefaultRepository.Should().BeEqualTo("2dust/v2rayN");
+        await WebReleaseChannel.DefaultRepository.Should().BeEqualTo("sinspired/v2rayN");
 
         var rejected = false;
         try
@@ -38,7 +38,7 @@ public class WebReleaseChannelTests
     [Test]
     public async Task TrustedAssetUrlsMustUseTheBuildRepositoryTagAndAsset()
     {
-        var repository = "2dust/v2rayN";
+        var repository = "sinspired/v2rayN";
         var tag = "7.25.3";
         var asset = "v2rayN-linux-64-WebAPI-update.zip";
         var trusted = $"https://github.com/{repository}/releases/download/{tag}/{asset}";
