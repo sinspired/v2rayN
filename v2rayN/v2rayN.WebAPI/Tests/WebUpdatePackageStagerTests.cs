@@ -91,7 +91,7 @@ public class WebUpdatePackageStagerTests
         await WebUpdatePackageStager.RequirePackage(parsed, "linux-arm64").Rid.Should().BeEqualTo("linux-arm64");
         await WebUpdatePackageStager.RequirePackage(parsed, "win-x64").Rid.Should().BeEqualTo("win-x64");
         await WebUpdatePackageStager.RequirePackage(parsed, "win-arm64").Rid.Should().BeEqualTo("win-arm64");
-        await WebReleaseChannel.IsTrustedAssetUrl(parsed.Packages[0].Url, "2dust/v2rayN", parsed.Version, parsed.Packages[0].Asset)
+        await WebReleaseChannel.IsTrustedAssetUrl(parsed.Packages[0].Url, "sinspired/v2rayN", parsed.Version, parsed.Packages[0].Asset)
             .Should().BeTrue();
 
         foreach (var rid in new[] { "linux-riscv64", "linux-loongarch64", "linux-unknown64" })
